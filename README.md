@@ -15,7 +15,7 @@
 
 配合以下 LuCI 插件使用：
 
-👉 https://github.com/Jaykwok2999/luci-app-tailscale
+👉 https://github.com/Jaykwok2999/luci-tailscale-app
 
 即可实现 OpenWrt 设备端 Tailscale 二进制文件的在线自动更新。
 
